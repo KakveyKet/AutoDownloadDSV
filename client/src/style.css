@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import "tailwindcss-animated";
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Condensed&display=swap");
+@layer utilities {
+  .font-roboto {
+    font-family: "Roboto Condensed", sans-serif;
+  }
+}
+
+/* Now you can use it safely in other layers */
+@layer base {
+  body {
+    @apply font-roboto;
+  }
+}
+
+:root {
+  --default-animation-duration: 500ms;
+  --default-animation-delay: 0s;
+  --default-animation-timing-function: ease;
+}
